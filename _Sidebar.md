@@ -1,0 +1,1 @@
+https://github.com/firebase/FirebaseUI-Android.wiki.git
